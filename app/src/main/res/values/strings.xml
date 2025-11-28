@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">FruitRetrofit</string>
+    <string name="Generar">Generar</string>
+    <string name="cat_logo_de_frutas">🍎 Catálogo de Frutas</string>
+    <string name="cargando">Cargando...</string>
+    <string name="editado_localmente">Editado localmente</string>
+    <string name="editar">Editar</string>
+    <string name="nombre_de_la_fruta">Nombre de la fruta</string>
+    <string name="informaci_n_bot_nica">🌿 Información Botánica</string>
+    <string name="familia">Familia</string>
+    <string name="orden">Orden</string>
+    <string name="g_nero">Género</string>
+    <string name="informaci_n_nutricional_por_100g">🍽️ Información Nutricional (por 100g)</string>
+    <string name="carbohidratos_g">Carbohidratos (g)</string>
+    <string name="prote_na_g">Proteína (g)</string>
+    <string name="grasa_g">Grasa (g)</string>
+    <string name="calor_as">Calorías</string>
+    <string name="az_car_g">Azúcar (g)</string>
+    <string name="eliminar">🗑️ Eliminar</string>
+    <string name="guardar">💾 Guardar</string>
+    <string name="informacion_nutricional">Informacion Nutricional</string>
+</resources>
